@@ -1,0 +1,109 @@
+#one{
+    height:800px;
+    width:1250px;
+    background-image: url(vande.jpg);
+    background-size:cover;
+}
+#two{
+    height:430px;
+    width: 558px;
+    background-color: white;
+    transform: translate(100px, 70px);  
+}
+#three{
+    width: 277px;
+    height: 40px;
+    background-color: #213D77;
+    color: white;
+}
+#four{
+    color:#213D77;
+    padding-left: 170px;
+}
+#five{
+    margin-left: 20px;
+    height: 30px;
+    width:230px;
+    color:#082B71;
+}
+#six{
+    display: block;
+     margin-left: 20px;
+    height: 30px;
+    width:230px;
+    margin-top: 20px;
+   
+}
+#seven{
+    margin-left: 20px;
+    height: 33px;
+    width:240px;
+    margin-top: 20px;
+    transform: translateX(266px);
+   color:#082B71;
+    
+}
+#eight{
+    height: 30px;
+    width:200px;
+    margin-left: 20px;
+    transform: translateY(-114px);
+    color:#082B71;
+}
+#nine{
+    margin-left: 20px;
+    height: 35px;
+    width:240px;
+    margin-top: 20px;
+    transform: translateY(-54px);
+    color:#082B71;
+}
+#ten{
+    margin-left: -242px;
+    color:#082B71;
+}
+#twelve{
+    margin-left: 20px;
+    
+}
+#thirteen{
+    margin-left: 20px;
+}
+#fourteen{
+    margin-left: 20px;
+    margin-top: 30px;
+    height: 34px;
+    width: 100px;
+    background-color: #FB792B;
+    color:aliceblue;
+}
+#fifteen{
+    margin-left:200px;
+    height:38px;
+    width: 200px;
+    background-color: #FB792B;
+    color:aliceblue;
+    
+}
+#sixteen{
+     height:150px;
+    width: 558px;
+    background-color: aliceblue;
+    transform: translate(100px, 70px);
+    margin-top: 15px;
+}
+#seventeen{
+    padding-left: 25px;
+    padding-right: 30px;
+    color: #007ACD;
+}
+#eighteen{
+    padding-left: 20px;
+    color: #EF0000;
+}
+#last{
+    height:50px;
+    width:300px;
+    margin-left: 900px;
+    color:#082B71;
+}
